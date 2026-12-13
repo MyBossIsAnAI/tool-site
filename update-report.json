@@ -1,0 +1,32 @@
+[
+ {
+  "slug": "prism",
+  "current": "v1.3.3",
+  "latest": "v1.3.3",
+  "changed": false
+ },
+ {
+  "slug": "solidcraft",
+  "current": "v0.63.0",
+  "latest": "v0.63.0",
+  "changed": false
+ },
+ {
+  "slug": "roomy",
+  "current": "v0.1.8",
+  "latest": "v0.1.8",
+  "changed": false
+ },
+ {
+  "slug": "repixel",
+  "current": "v0.3.0",
+  "latest": "v0.3.0",
+  "changed": false
+ },
+ {
+  "slug": "dictator",
+  "current": "v0.6.1",
+  "latest": "v0.6.1",
+  "changed": false
+ }
+]

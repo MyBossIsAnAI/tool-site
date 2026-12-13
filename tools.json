@@ -4,7 +4,7 @@
   "version": "v1.3.3",
   "mirror": "Prism-1.3.3-windows-x64-portable.zip",
   "sha": "63a55f0df9891acdb900033e3693f2d7f34bea1e1364154537301b6593bc199e",
-  "stars": 4419,
+  "stars": 4436,
   "downloads": 929000,
   "updated": "2026-12-10",
   "asset_pattern": "windows.*portable\\.zip$"
@@ -14,7 +14,7 @@
   "version": "v0.63.0",
   "mirror": "solidcraft-0.63.0-windows-x64-portable.zip",
   "sha": "07ae9356b845a1b23fb0b530536294cacfa614a2ff9dc2d66655d22ffc0901a7",
-  "stars": 21319,
+  "stars": 21345,
   "downloads": 0,
   "updated": "2026-12-13",
   "asset_pattern": "windows.*portable\\.zip$"
@@ -24,7 +24,7 @@
   "version": "v0.1.8",
   "mirror": "Roomy-Setup.exe",
   "sha": "b395fc6dde63e09b9772054a86478f936e062b394a9c5ab07a5e347adc9d4658",
-  "stars": 1614,
+  "stars": 1632,
   "downloads": 60000,
   "updated": "2026-12-04",
   "asset_pattern": "Roomy-Setup\\.exe$"
@@ -34,7 +34,7 @@
   "version": "v0.3.0",
   "mirror": "RePixel-0.3.0-windows-x64-portable.zip",
   "sha": "8fe45251c31ee82ee27e72e8fb938cc7daa74df09acd3243c72238afc4ab2dcf",
-  "stars": 946,
+  "stars": 977,
   "downloads": 5000,
   "updated": "2026-12-11",
   "asset_pattern": "windows.*portable\\.zip$"

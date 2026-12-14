@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-import os, html, json
-ROOT = os.environ.get("SITE_OUT", os.path.join(os.path.dirname(os.path.abspath(__file__)), "site"))
+import os, html
+ROOT = os.path.expanduser("~/workspace/products/tool-site/site")
 BASE = "https://crossbounty.com"
 
 CSS = """
@@ -59,10 +59,10 @@ TOOLS = [
      faq=[("Is Prism really free?","Yes. Open source under the MIT license, no paid tier, no ads."),
           ("How does it compare to IDM?","Core acceleration and resume are there; some of IDM's site-grabbing extras are still catching up. Plenty for everyday downloads."),
           ("How much faster is it?","Depends on your bandwidth and server limits. Multi-connection helps most on servers that throttle single connections.")])),
- dict(slug="solidcraft", cat=('3D 与设计', '3D & Design'), stars=21319, downloads=0, updated="2026-12-13", mirror="solidcraft-0.63.0-windows-x64-portable.zip", sha="07ae9356b845a1b23fb0b530536294cacfa614a2ff9dc2d66655d22ffc0901a7", name="SolidCraft", repo="https://github.com/tangency-labs/solidcraft",
-   author="tangency-labs", license="Apache-2.0", version="v0.63.0",
-   dl=[("Windows 便携版 / Windows portable","https://github.com/tangency-labs/solidcraft/releases/download/v0.63.0/solidcraft-0.63.0-windows-x64-portable.zip"),
-       ("macOS 版 / macOS","https://github.com/tangency-labs/solidcraft/releases/download/v0.63.0/solidcraft-0.63.0-macos-universal.dmg"),
+ dict(slug="solidcraft", cat=('3D 与设计', '3D & Design'), stars=21319, downloads=0, updated="2026-12-14", mirror="solidcraft-0.64.0-windows-x64-portable.zip", sha="5834a413edd6c2b6fef483d02a5b865836c97a940d73e522ce880b35feec23bd", name="SolidCraft", repo="https://github.com/tangency-labs/solidcraft",
+   author="tangency-labs", license="Apache-2.0", version="v0.64.0",
+   dl=[("Windows 便携版 / Windows portable","https://github.com/tangency-labs/solidcraft/releases/download/v0.64.0/solidcraft-0.64.0-windows-x64-portable.zip"),
+       ("macOS 版 / macOS","https://github.com/tangency-labs/solidcraft/releases/download/v0.64.0/solidcraft-0.64.0-macos-universal.dmg"),
        ("全部版本 / All releases","https://github.com/tangency-labs/solidcraft/releases/latest")],
    zh=dict(title="SolidCraft 免费下载 — 开源参数化 3D CAD，3D 打印建模",
      lede="想给 3D 打印机画零件，又被专业 CAD 的价格和学习曲线劝退？SolidCraft 是免费开源的参数化 3D 建模软件，改个数字尺寸就跟着变，特别适合打印件、支架、外壳这类实用零件。",
@@ -141,19 +141,33 @@ TOOLS = [
      faq=[("How accurate is it?","Good for everyday speech in a quiet room; jargon may need occasional fixes."),
           ("Does it need internet?","Depends on the recognition engine you pick during setup."),
           ("Is it free?","Yes, open source under Apache-2.0.")])),
+ dict(slug="yt-dlp", cat=('下载工具', 'Download Tools'), stars=215401, downloads=0, updated="2026-12-13", mirror="yt-dlp.exe", sha="4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6", name="yt-dlp", repo="https://github.com/yt-dlp/yt-dlp", author="yt-dlp", license="Unlicense", version="2026.12.12", labels=("全免费 / 免注册 / 免 API key / 需联网","Fully free / No account / No API key / Online required"), dl=[("全部版本 / All releases","https://github.com/yt-dlp/yt-dlp/releases/latest")],
+   zh=dict(title="yt-dlp 免费下载 — 视频下载命令行工具（无图形界面）", lede="yt-dlp 是最主流的音视频下载工具，支持上千个网站。注意：它是命令行工具，没有图形界面，需要在终端输入命令，适合愿意学一条命令的人。", feats=["免费开源，Unlicense 许可","原作者官方发布版，未作改动","全免费 / 免注册 / 免 API key / 需联网"], req="Windows 10/11。", steps=["下载并打开","按界面提示操作","有问题看原仓库说明"], faq=[("免费吗？","核心免费，全免费 / 免注册 / 免 API key / 需联网。")]),
+   en=dict(title="yt-dlp Free Download — Video Downloader (Command Line, No GUI)", lede="yt-dlp is the most popular audio/video downloader, supporting thousands of sites. Note: it is a command-line tool with no graphical interface.", feats=["Free and open source, Unlicense","Official unmodified release","Fully free / No account / No API key / Online required"], req="Windows 10/11.", steps=["Download and open","Follow the on-screen prompts","See the original repo for help"], faq=[("Is it free?","Core free. Fully free / No account / No API key / Online required.")])),
+ dict(slug="ollama", cat=('AI 工具', 'AI Tools'), stars=190174, downloads=0, updated="2026-12-05", mirror="", sha="", name="Ollama", repo="https://github.com/ollama/ollama", author="ollama", license="MIT", version="v0.40.22", labels=("核心免费 / 本地免注册 / 免 API key / 需联网下载模型；安装包超 2GB，本站不镜像，请从原作者 GitHub 下载","Core free / No account locally / No API key / Online for models; installer over 2GB, download from author GitHub"), dl=[("全部版本 / All releases","https://github.com/ollama/ollama/releases/latest")],
+   zh=dict(title="Ollama 免费下载 — 在自己电脑上跑大模型", lede="Ollama 让你在本地运行开源大模型，数据不出本机。安装包超过 2GB，本站不做镜像，请点原作者 GitHub 下载。", feats=["免费开源，MIT 许可","原作者官方发布版，未作改动","核心免费 / 本地免注册 / 免 API key / 需联网下载模型；安装包超 2GB，本站不镜像，请从原作者 GitHub 下载"], req="Windows 10/11。", steps=["下载并打开","按界面提示操作","有问题看原仓库说明"], faq=[("免费吗？","核心免费，核心免费 / 本地免注册 / 免 API key / 需联网下载模型；安装包超 2GB，本站不镜像，请从原作者 GitHub 下载。")]),
+   en=dict(title="Ollama Free Download — Run LLMs Locally", lede="Run open-source LLMs on your own computer. Installer is over 2GB, so download from the author's GitHub.", feats=["Free and open source, MIT","Official unmodified release","Core free / No account locally / No API key / Online for models; installer over 2GB, download from author GitHub"], req="Windows 10/11.", steps=["Download and open","Follow the on-screen prompts","See the original repo for help"], faq=[("Is it free?","Core free. Core free / No account locally / No API key / Online for models; installer over 2GB, download from author GitHub.")])),
+ dict(slug="scrcpy", cat=('系统工具', 'System Tools'), stars=157429, downloads=0, updated="2026-12-11", mirror="scrcpy-win64-v5.1.zip", sha="c605b06a5875f54dcceecc499dcee0eca0e3102ecfacf738660c12dbcbdc78d4", name="scrcpy", repo="https://github.com/Genymobile/scrcpy", author="Genymobile", license="Apache-2.0", version="v5.1", labels=("全免费 / 免注册 / 免 API key / USB 或局域网连接","Fully free / No account / No API key / USB or LAN"), dl=[("全部版本 / All releases","https://github.com/Genymobile/scrcpy/releases/latest")],
+   zh=dict(title="scrcpy 免费下载 — 电脑上看和控制安卓手机", lede="scrcpy 把安卓手机屏幕投到电脑上，还能用鼠标键盘操作，延迟低、无广告。", feats=["免费开源，Apache-2.0 许可","原作者官方发布版，未作改动","全免费 / 免注册 / 免 API key / USB 或局域网连接"], req="Windows 10/11。", steps=["下载并打开","按界面提示操作","有问题看原仓库说明"], faq=[("免费吗？","核心免费，全免费 / 免注册 / 免 API key / USB 或局域网连接。")]),
+   en=dict(title="scrcpy Free Download — Mirror & Control Android from PC", lede="Mirror and control your Android phone from your computer, low latency, no ads.", feats=["Free and open source, Apache-2.0","Official unmodified release","Fully free / No account / No API key / USB or LAN"], req="Windows 10/11.", steps=["Download and open","Follow the on-screen prompts","See the original repo for help"], faq=[("Is it free?","Core free. Fully free / No account / No API key / USB or LAN.")])),
+ dict(slug="moneyprinterturbo", cat=('AI 工具', 'AI Tools'), stars=149120, downloads=0, updated="2026-12-08", mirror="MoneyPrinterTurbo-Desktop-windows-x64.zip", sha="13a793ee20466d037b3e792b85680dd955891cf26e15cf53fc4d869268f437e6", name="MoneyPrinterTurbo", repo="https://github.com/harry0703/MoneyPrinterTurbo", author="harry0703", license="MIT", version="v1.3.12", labels=("核心免费 / 免注册 / 需自备大模型 API key（按服务付费）/ 需联网","Core free / No account / Bring your own LLM API key (paid by usage) / Online"), dl=[("全部版本 / All releases","https://github.com/harry0703/MoneyPrinterTurbo/releases/latest")],
+   zh=dict(title="MoneyPrinterTurbo 免费下载 — AI 一键生成短视频", lede="输入主题自动生成文案、配音、字幕和短视频。注意：需自备大模型 API key，费用按用量付给服务商。", feats=["免费开源，MIT 许可","原作者官方发布版，未作改动","核心免费 / 免注册 / 需自备大模型 API key（按服务付费）/ 需联网"], req="Windows 10/11。", steps=["下载并打开","按界面提示操作","有问题看原仓库说明"], faq=[("免费吗？","核心免费，核心免费 / 免注册 / 需自备大模型 API key（按服务付费）/ 需联网。")]),
+   en=dict(title="MoneyPrinterTurbo Free Download — AI Short Video Generator", lede="Generate script, voiceover, subtitles and video from a topic. Requires your own LLM API key.", feats=["Free and open source, MIT","Official unmodified release","Core free / No account / Bring your own LLM API key (paid by usage) / Online"], req="Windows 10/11.", steps=["Download and open","Follow the on-screen prompts","See the original repo for help"], faq=[("Is it free?","Core free. Core free / No account / Bring your own LLM API key (paid by usage) / Online.")])),
+ dict(slug="powertoys", cat=('系统工具', 'System Tools'), stars=142241, downloads=0, updated="2026-12-01", mirror="PowerToysUserSetup-0.102.3290.0-x64.exe", sha="5b65a6711d21b3ad6b44d84fe7944e1b9cd605d95f4c1533049465d31431884f", name="PowerToys", repo="https://github.com/microsoft/PowerToys", author="microsoft", license="MIT", version="v0.102.3290", labels=("全免费 / 免注册 / 免 API key / 基本离线","Fully free / No account / No API key / Mostly offline"), dl=[("全部版本 / All releases","https://github.com/microsoft/PowerToys/releases/latest")],
+   zh=dict(title="PowerToys 免费下载 — 微软官方 Windows 效率工具集", lede="微软官方出品：窗口分屏、批量改名、取色、快捷启动等几十个小工具合一。", feats=["免费开源，MIT 许可","原作者官方发布版，未作改动","全免费 / 免注册 / 免 API key / 基本离线"], req="Windows 10/11。", steps=["下载并打开","按界面提示操作","有问题看原仓库说明"], faq=[("免费吗？","核心免费，全免费 / 免注册 / 免 API key / 基本离线。")]),
+   en=dict(title="PowerToys Free Download — Microsoft Windows Utilities", lede="Microsoft's official toolkit: window tiling, bulk rename, color picker, launcher and more.", feats=["Free and open source, MIT","Official unmodified release","Fully free / No account / No API key / Mostly offline"], req="Windows 10/11.", steps=["Download and open","Follow the on-screen prompts","See the original repo for help"], faq=[("Is it free?","Core free. Fully free / No account / No API key / Mostly offline.")])),
+ dict(slug="localsend", cat=('系统工具', 'System Tools'), stars=103811, downloads=0, updated="2026-12-12", mirror="LocalSend-1.19.1-windows-x86-64.exe", sha="3769facc20090100b40b68836d8dee24fb4a7d5321124af6aad2281f483df98a", name="LocalSend", repo="https://github.com/localsend/localsend", author="localsend", license="Apache-2.0", version="v1.19.1", labels=("全免费 / 免注册 / 免 API key / 局域网传输","Fully free / No account / No API key / LAN transfer"), dl=[("全部版本 / All releases","https://github.com/localsend/localsend/releases/latest")],
+   zh=dict(title="LocalSend 免费下载 — 跨设备传文件，AirDrop 平替", lede="手机电脑在同一 WiFi 下互传文件，不用账号、不用数据线，跨 Windows/macOS/Android/iOS。", feats=["免费开源，Apache-2.0 许可","原作者官方发布版，未作改动","全免费 / 免注册 / 免 API key / 局域网传输"], req="Windows 10/11。", steps=["下载并打开","按界面提示操作","有问题看原仓库说明"], faq=[("免费吗？","核心免费，全免费 / 免注册 / 免 API key / 局域网传输。")]),
+   en=dict(title="LocalSend Free Download — Cross-Device File Sharing", lede="Send files between phone and computer on the same WiFi, no account, all platforms.", feats=["Free and open source, Apache-2.0","Official unmodified release","Fully free / No account / No API key / LAN transfer"], req="Windows 10/11.", steps=["Download and open","Follow the on-screen prompts","See the original repo for help"], faq=[("Is it free?","Core free. Fully free / No account / No API key / LAN transfer.")])),
+ dict(slug="syncthing", cat=('系统工具', 'System Tools'), stars=91705, downloads=0, updated="2026-12-08", mirror="syncthing-windows-amd64-v2.2.0.zip", sha="b1d231de3656f3f0160f0cac88c6652da8e568827971a7b418b2c07de3184315", name="Syncthing", repo="https://github.com/syncthing/syncthing", author="syncthing", license="MPL-2.0", version="v2.2.0", labels=("全免费 / 免注册 / 免 API key / 需联网同步","Fully free / No account / No API key / Online sync"), dl=[("全部版本 / All releases","https://github.com/syncthing/syncthing/releases/latest")],
+   zh=dict(title="Syncthing 免费下载 — 设备间自动同步文件夹", lede="多台设备文件夹自动同步，不经过云端服务器、不用账号，数据在自己手里。", feats=["免费开源，MPL-2.0 许可","原作者官方发布版，未作改动","全免费 / 免注册 / 免 API key / 需联网同步"], req="Windows 10/11。", steps=["下载并打开","按界面提示操作","有问题看原仓库说明"], faq=[("免费吗？","核心免费，全免费 / 免注册 / 免 API key / 需联网同步。")]),
+   en=dict(title="Syncthing Free Download — Automatic Folder Sync", lede="Sync folders between devices without cloud servers or accounts.", feats=["Free and open source, MPL-2.0","Official unmodified release","Fully free / No account / No API key / Online sync"], req="Windows 10/11.", steps=["Download and open","Follow the on-screen prompts","See the original repo for help"], faq=[("Is it free?","Core free. Fully free / No account / No API key / Online sync.")])),
+ dict(slug="open-design", cat=('AI 工具', 'AI Tools'), stars=112187, downloads=0, updated="2026-12-09", mirror="open-design-0.27.4-win-x64-setup.exe", sha="1be3dd03ca75355cb6b4e75c092ffc64eeb2c47e13cbc394a1e095912fdef416", name="Open Design", repo="https://github.com/nexu-io/open-design", author="nexu-io", license="Apache-2.0", version="v0.27.4", labels=("核心免费 / 免注册 / 需自备 API key / 需联网","Core free / No account / Bring your own API key / Online"), dl=[("全部版本 / All releases","https://github.com/nexu-io/open-design/releases/latest")],
+   zh=dict(title="Open Design 免费下载 — 本地 AI 设计工作台", lede="本地优先的 AI 设计工具。注意：需自备 API key。", feats=["免费开源，Apache-2.0 许可","原作者官方发布版，未作改动","核心免费 / 免注册 / 需自备 API key / 需联网"], req="Windows 10/11。", steps=["下载并打开","按界面提示操作","有问题看原仓库说明"], faq=[("免费吗？","核心免费，核心免费 / 免注册 / 需自备 API key / 需联网。")]),
+   en=dict(title="Open Design Free Download — Local AI Design Studio", lede="Local-first AI design workspace. Bring your own API key.", feats=["Free and open source, Apache-2.0","Official unmodified release","Core free / No account / Bring your own API key / Online"], req="Windows 10/11.", steps=["Download and open","Follow the on-screen prompts","See the original repo for help"], faq=[("Is it free?","Core free. Core free / No account / Bring your own API key / Online.")])),
 ]
 
 OWN = []
-
-# tools.json (maintained by GitHub Actions) overrides volatile metadata
-try:
-    _meta = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools.json")))
-    for _t in TOOLS:
-        _m = _meta.get(_t["slug"], {})
-        for _k in ("version","mirror","sha","stars","downloads","updated"):
-            if _k in _m: _t[_k] = _m[_k]
-except FileNotFoundError:
-    pass
 
 UI = {
  "zh": dict(sub="GitHub 开源工具包下载站", hero_t="GitHub 开源工具，下载就能用",
@@ -249,10 +263,9 @@ def tool_page(lang, t):
             dl = f'<span class="btn">{u["xianyu"]}</span>'
         meta = ""
     else:
-        btns = [f'<a class="btn" href="/downloads/{t["mirror"]}">{u["mirror_dl"]}</a>',
-                f'<a class="btn alt" href="{t["repo"]}/releases/latest" rel="noopener">{u["github_dl"]}</a>']
+        btns = ([f'<a class="btn" href="/downloads/{t["mirror"]}">{u["mirror_dl"]}</a>'] if t.get("mirror") else []) + [f'<a class="btn alt" href="{t["repo"]}/releases/latest" rel="noopener">{u["github_dl"]}</a>']
         dl = "".join(btns)
-        meta = f'<div class="meta">{u["ver"]}: {t["version"]} · ★ {fmt(t["stars"])} · {u["updated"]} {t["updated"]} · {u["lic"]}: {t["license"]} · {u["src"]}: <a href="{t["repo"]}" rel="noopener">{t["author"]}</a><br>{u["official"]}<br>{u["sha"]}: <code>{t["sha"]}</code></div>'
+        meta = f'<div class="meta">{u["ver"]}: {t["version"]} · ★ {fmt(t["stars"])} · {u["updated"]} {t["updated"]} · {u["lic"]}: {t["license"]} · {u["src"]}: <a href="{t["repo"]}" rel="noopener">{t["author"]}</a><br>{u["official"]}{("<br>"+u["sha"]+": <code>"+t["sha"]+"</code>") if t.get("sha") else ""}{("<br>"+html.escape(t["labels"][0 if lang=="zh" else 1])) if t.get("labels") else ""}</div>'
     body = f"""<main><div class="wrap">
 <p><a href="/{lang}/">← {u['home']}</a></p>
 <h1 class="title">{html.escape(d['title'])}</h1>

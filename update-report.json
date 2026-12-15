@@ -2,14 +2,18 @@
  {
   "slug": "prism",
   "current": "v1.3.3",
-  "latest": "v1.3.3",
-  "changed": false
+  "latest": "v1.3.4",
+  "changed": true,
+  "asset": "Prism-1.3.4-windows-x64-portable.zip",
+  "sha256": "ee34948c5d5d3b718a85d65c66ea159a06d3839eae0f4cd832d59a03b81918f7"
  },
  {
   "slug": "solidcraft",
-  "current": "v0.63.0",
-  "latest": "v0.63.0",
-  "changed": false
+  "current": "v0.64.0",
+  "latest": "v0.65.0",
+  "changed": true,
+  "asset": "solidcraft-0.65.0-windows-arm64-portable.zip",
+  "sha256": "00c91f75273e8439a32c29f381ec816ebaa0e93db3bfc90d0c8a4fb4c3f8fbe6"
  },
  {
   "slug": "roomy",
@@ -27,6 +31,50 @@
   "slug": "dictator",
   "current": "v0.6.1",
   "latest": "v0.6.1",
+  "changed": false
+ },
+ {
+  "slug": "yt-dlp",
+  "current": "2026.12.12",
+  "latest": "2026.12.12",
+  "changed": false
+ },
+ {
+  "slug": "scrcpy",
+  "current": "v5.1",
+  "latest": "v5.1",
+  "changed": false
+ },
+ {
+  "slug": "moneyprinterturbo",
+  "current": "v1.3.12",
+  "latest": "v1.3.13",
+  "changed": true,
+  "asset": "MoneyPrinterTurbo-Desktop-windows-x64.zip",
+  "sha256": "0c5e342e3d9e3faa6da6865d0d49c6e0f12a50a81f42dbad0e1ba59a5d4c3e64"
+ },
+ {
+  "slug": "powertoys",
+  "current": "v0.102.3290",
+  "latest": "v0.102.3290",
+  "changed": false
+ },
+ {
+  "slug": "localsend",
+  "current": "v1.19.1",
+  "latest": "v1.19.1",
+  "changed": false
+ },
+ {
+  "slug": "syncthing",
+  "current": "v2.2.0",
+  "latest": "v2.2.0",
+  "changed": false
+ },
+ {
+  "slug": "open-design",
+  "current": "open-design-v0.27.4",
+  "latest": "open-design-v0.27.4",
   "changed": false
  }
 ]

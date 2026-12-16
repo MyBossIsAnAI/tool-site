@@ -7,17 +7,17 @@
  },
  {
   "slug": "solidcraft",
-  "current": "v0.65.0",
+  "current": "v0.66.0",
   "latest": "v0.66.0",
-  "changed": true,
-  "asset": "solidcraft-0.66.0-windows-arm64-portable.zip",
-  "sha256": "cd32e95396bd00dd1baa04009678685fb9b5df1c5e5624f17b86a1bc551c52d9"
+  "changed": false
  },
  {
   "slug": "roomy",
   "current": "v0.1.8",
-  "latest": "v0.1.8",
-  "changed": false
+  "latest": "v0.1.9",
+  "changed": true,
+  "asset": "Roomy-Setup.exe",
+  "sha256": "1057e6821abea3c55f89b82af317503ce9de45851c18dfc8e054a0ff174481d2"
  },
  {
   "slug": "repixel",

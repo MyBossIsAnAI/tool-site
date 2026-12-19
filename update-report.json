@@ -1,19 +1,17 @@
 [
  {
   "slug": "prism",
-  "current": "v1.3.5",
+  "current": "v1.4.1",
   "latest": "v1.4.1",
-  "changed": true,
-  "asset": "Prism-1.4.1-windows-x64-portable.zip",
-  "sha256": "f4d480b2b62453ba52179dd08c109cfe1b0211bf9e42235b89a58cfd6c75e98a"
+  "changed": false
  },
  {
   "slug": "solidcraft",
-  "current": "v0.67.0",
-  "latest": "v0.67.1",
+  "current": "v0.67.1",
+  "latest": "v0.68.0",
   "changed": true,
-  "asset": "solidcraft-0.67.1-windows-arm64-portable.zip",
-  "sha256": "6297fc65ed8790b6127fccbc076b7ec0790970dc58daeb16ab5e9bbbb5ce72e2"
+  "asset": "solidcraft-0.68.0-windows-arm64-portable.zip",
+  "sha256": "22233d60b425814a650b568f2f1fe95f5c7aac95ac819f7e366af3520c0a3c36"
  },
  {
   "slug": "roomy",
@@ -29,11 +27,9 @@
  },
  {
   "slug": "dictator",
-  "current": "v0.6.1",
+  "current": "v0.8.0",
   "latest": "v0.8.0",
-  "changed": true,
-  "asset": "Dictator-Setup-0.8.0.exe",
-  "sha256": "16e22fbc2c9df0276151718663326b38c179373fc09f0bcd0c10690b26f89149"
+  "changed": false
  },
  {
   "slug": "yt-dlp",

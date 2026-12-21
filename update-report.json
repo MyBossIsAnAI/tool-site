@@ -1,11 +1,9 @@
 [
  {
   "slug": "prism",
-  "current": "v1.4.1",
+  "current": "v1.4.2",
   "latest": "v1.4.2",
-  "changed": true,
-  "asset": "Prism-1.4.2-windows-x64-portable.zip",
-  "sha256": "d374f4b9d3208ca4aa42cf3f01e4ca7b4b2e376297cbf31148a72b4e85e2d199"
+  "changed": false
  },
  {
   "slug": "solidcraft",

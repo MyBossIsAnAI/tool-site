@@ -2,14 +2,18 @@
  {
   "slug": "prism",
   "current": "v1.4.2",
-  "latest": "v1.4.2",
-  "changed": false
+  "latest": "v1.4.3",
+  "changed": true,
+  "asset": "Prism-1.4.3-windows-x64-portable.zip",
+  "sha256": "a3f97688dd4b34622b40c072e7ad2740b370dbed8ed4be756d10d86ddc458cc5"
  },
  {
   "slug": "solidcraft",
   "current": "v0.68.0",
-  "latest": "v0.68.0",
-  "changed": false
+  "latest": "v0.69.1",
+  "changed": true,
+  "asset": "solidcraft-0.69.1-windows-arm64-portable.zip",
+  "sha256": "b6b13cd2f791d68ed461da4303b673a891d3ece357ec0a8aef32759674a5a0b4"
  },
  {
   "slug": "roomy",
@@ -38,8 +42,10 @@
  {
   "slug": "scrcpy",
   "current": "v5.1",
-  "latest": "v5.1",
-  "changed": false
+  "latest": "v5.2",
+  "changed": true,
+  "asset": "scrcpy-win64-v5.2.zip",
+  "sha256": "f5f70ed1f7fa09577f1b6d79743623bfd52f325c5e4d3c37eec6771d8234e0fa"
  },
  {
   "slug": "moneyprinterturbo",
@@ -50,8 +56,10 @@
  {
   "slug": "powertoys",
   "current": "v0.102.3290",
-  "latest": "v0.102.3290",
-  "changed": false
+  "latest": "v0.103.3551",
+  "changed": true,
+  "asset": "PowerToysUserSetup-0.103.3551.0-x64.exe",
+  "sha256": "fa51b2c2760458a2d699c0d80dd3d5024368986c26cdcb00981717f14ded8c60"
  },
  {
   "slug": "localsend",

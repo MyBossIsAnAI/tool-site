@@ -1,22 +1,22 @@
 {
  "prism": {
   "repo": "FortoGraphy/prism-download-manager",
-  "version": "v1.4.2",
-  "mirror": "Prism-1.4.2-windows-x64-portable.zip",
-  "sha": "d374f4b9d3208ca4aa42cf3f01e4ca7b4b2e376297cbf31148a72b4e85e2d199",
-  "stars": 6253,
-  "downloads": 10494,
-  "updated": "2026-12-20",
+  "version": "v1.4.3",
+  "mirror": "Prism-1.4.3-windows-x64-portable.zip",
+  "sha": "a3f97688dd4b34622b40c072e7ad2740b370dbed8ed4be756d10d86ddc458cc5",
+  "stars": 6391,
+  "downloads": 2866,
+  "updated": "2026-12-22",
   "asset_pattern": "windows.*portable\\.zip$"
  },
  "solidcraft": {
   "repo": "tangency-labs/solidcraft",
-  "version": "v0.68.0",
-  "mirror": "solidcraft-0.68.0-windows-arm64-portable.zip",
-  "sha": "22233d60b425814a650b568f2f1fe95f5c7aac95ac819f7e366af3520c0a3c36",
-  "stars": 22455,
-  "downloads": 44346,
-  "updated": "2026-12-19",
+  "version": "v0.69.1",
+  "mirror": "solidcraft-0.69.1-windows-arm64-portable.zip",
+  "sha": "b6b13cd2f791d68ed461da4303b673a891d3ece357ec0a8aef32759674a5a0b4",
+  "stars": 22578,
+  "downloads": 69408,
+  "updated": "2026-12-22",
   "asset_pattern": "windows.*portable\\.zip$"
  },
  "roomy": {
@@ -24,7 +24,7 @@
   "version": "v0.1.9",
   "mirror": "Roomy-Setup.exe",
   "sha": "1057e6821abea3c55f89b82af317503ce9de45851c18dfc8e054a0ff174481d2",
-  "stars": 2106,
+  "stars": 2162,
   "downloads": 1331,
   "updated": "2026-12-16",
   "asset_pattern": "Roomy-Setup\\.exe$"
@@ -34,7 +34,7 @@
   "version": "v0.4.0",
   "mirror": "RePixel-0.4.0-windows-arm64-portable.zip",
   "sha": "fc35ce37af6b8f6fd15bdaf60b9b6bb50bb0d2dabd1ea7a8ac4965b5e385c34c",
-  "stars": 1708,
+  "stars": 1778,
   "downloads": 669,
   "updated": "2026-12-16",
   "asset_pattern": "windows.*portable\\.zip$"
@@ -44,7 +44,7 @@
   "version": "v0.8.0",
   "mirror": "Dictator-Setup-0.8.0.exe",
   "sha": "16e22fbc2c9df0276151718663326b38c179373fc09f0bcd0c10690b26f89149",
-  "stars": 1297,
+  "stars": 1295,
   "downloads": 29,
   "updated": "2026-12-17",
   "asset_pattern": "Dictator-Setup-.*\\.exe$"
@@ -54,19 +54,19 @@
   "version": "2026.12.12",
   "mirror": "yt-dlp.exe",
   "sha": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
-  "stars": 217293,
+  "stars": 217534,
   "downloads": 0,
   "updated": "2026-12-13",
   "asset_pattern": "^yt-dlp\\.exe$"
  },
  "scrcpy": {
   "repo": "Genymobile/scrcpy",
-  "version": "v5.1",
-  "mirror": "scrcpy-win64-v5.1.zip",
-  "sha": "c605b06a5875f54dcceecc499dcee0eca0e3102ecfacf738660c12dbcbdc78d4",
-  "stars": 158766,
-  "downloads": 0,
-  "updated": "2026-12-11",
+  "version": "v5.2",
+  "mirror": "scrcpy-win64-v5.2.zip",
+  "sha": "f5f70ed1f7fa09577f1b6d79743623bfd52f325c5e4d3c37eec6771d8234e0fa",
+  "stars": 158857,
+  "downloads": 5520,
+  "updated": "2026-12-22",
   "asset_pattern": "scrcpy-win64-.*\\.zip$"
  },
  "moneyprinterturbo": {
@@ -74,19 +74,19 @@
   "version": "v1.3.13",
   "mirror": "MoneyPrinterTurbo-Desktop-windows-x64.zip",
   "sha": "0c5e342e3d9e3faa6da6865d0d49c6e0f12a50a81f42dbad0e1ba59a5d4c3e64",
-  "stars": 150150,
+  "stars": 150324,
   "downloads": 261,
   "updated": "2026-12-15",
   "asset_pattern": "windows-x64\\.zip$"
  },
  "powertoys": {
   "repo": "microsoft/PowerToys",
-  "version": "v0.102.3290",
-  "mirror": "PowerToysUserSetup-0.102.3290.0-x64.exe",
-  "sha": "5b65a6711d21b3ad6b44d84fe7944e1b9cd605d95f4c1533049465d31431884f",
-  "stars": 142664,
-  "downloads": 0,
-  "updated": "2026-12-01",
+  "version": "v0.103.3551",
+  "mirror": "PowerToysUserSetup-0.103.3551.0-x64.exe",
+  "sha": "fa51b2c2760458a2d699c0d80dd3d5024368986c26cdcb00981717f14ded8c60",
+  "stars": 142740,
+  "downloads": 130524,
+  "updated": "2026-12-22",
   "asset_pattern": "PowerToysUserSetup-.*-x64\\.exe$"
  },
  "localsend": {
@@ -94,7 +94,7 @@
   "version": "v1.19.1",
   "mirror": "LocalSend-1.19.1-windows-x86-64.exe",
   "sha": "3769facc20090100b40b68836d8dee24fb4a7d5321124af6aad2281f483df98a",
-  "stars": 105370,
+  "stars": 105601,
   "downloads": 0,
   "updated": "2026-12-12",
   "asset_pattern": "windows-x86-64\\.exe$"
@@ -104,7 +104,7 @@
   "version": "v2.2.0",
   "mirror": "syncthing-windows-amd64-v2.2.0.zip",
   "sha": "b1d231de3656f3f0160f0cac88c6652da8e568827971a7b418b2c07de3184315",
-  "stars": 91955,
+  "stars": 92020,
   "downloads": 0,
   "updated": "2026-12-08",
   "asset_pattern": "syncthing-windows-amd64-.*\\.zip$"
@@ -114,7 +114,7 @@
   "version": "open-design-v0.27.4",
   "mirror": "open-design-0.27.4-win-x64-setup.exe",
   "sha": "1be3dd03ca75355cb6b4e75c092ffc64eeb2c47e13cbc394a1e095912fdef416",
-  "stars": 113019,
+  "stars": 113115,
   "downloads": 0,
   "updated": "2026-12-09",
   "asset_pattern": "win-x64-setup\\.exe$"

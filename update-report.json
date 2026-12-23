@@ -1,19 +1,17 @@
 [
  {
   "slug": "prism",
-  "current": "v1.4.2",
+  "current": "v1.4.3",
   "latest": "v1.4.3",
-  "changed": true,
-  "asset": "Prism-1.4.3-windows-x64-portable.zip",
-  "sha256": "a3f97688dd4b34622b40c072e7ad2740b370dbed8ed4be756d10d86ddc458cc5"
+  "changed": false
  },
  {
   "slug": "solidcraft",
-  "current": "v0.68.0",
-  "latest": "v0.69.1",
+  "current": "v0.69.1",
+  "latest": "v0.70.0",
   "changed": true,
-  "asset": "solidcraft-0.69.1-windows-arm64-portable.zip",
-  "sha256": "b6b13cd2f791d68ed461da4303b673a891d3ece357ec0a8aef32759674a5a0b4"
+  "asset": "solidcraft-0.70.0-windows-arm64-portable.zip",
+  "sha256": "aa0e2fb261ba2ab83c5fb7babf486e6203f6e59ed61c84e5be56a760a4fafed6"
  },
  {
   "slug": "roomy",
@@ -24,8 +22,10 @@
  {
   "slug": "repixel",
   "current": "v0.4.0",
-  "latest": "v0.4.0",
-  "changed": false
+  "latest": "v0.5.0",
+  "changed": true,
+  "asset": "RePixel-0.5.0-windows-arm64-portable.zip",
+  "sha256": "1de51ddd55906a2f6a8f0a4b7d1201da439e41e7334f82a8486b9d7364d4958f"
  },
  {
   "slug": "dictator",
@@ -41,11 +41,9 @@
  },
  {
   "slug": "scrcpy",
-  "current": "v5.1",
+  "current": "v5.2",
   "latest": "v5.2",
-  "changed": true,
-  "asset": "scrcpy-win64-v5.2.zip",
-  "sha256": "f5f70ed1f7fa09577f1b6d79743623bfd52f325c5e4d3c37eec6771d8234e0fa"
+  "changed": false
  },
  {
   "slug": "moneyprinterturbo",
@@ -55,11 +53,9 @@
  },
  {
   "slug": "powertoys",
-  "current": "v0.102.3290",
+  "current": "v0.103.3551",
   "latest": "v0.103.3551",
-  "changed": true,
-  "asset": "PowerToysUserSetup-0.103.3551.0-x64.exe",
-  "sha256": "fa51b2c2760458a2d699c0d80dd3d5024368986c26cdcb00981717f14ded8c60"
+  "changed": false
  },
  {
   "slug": "localsend",

@@ -2,16 +2,18 @@
  {
   "slug": "prism",
   "current": "v1.4.3",
-  "latest": "v1.4.3",
-  "changed": false
+  "latest": "v1.4.4",
+  "changed": true,
+  "asset": "Prism-1.4.4-windows-x64-portable.zip",
+  "sha256": "fd1c4c988f1b1ea613b8373083084cc5710427bf12d0d0bceafedc6096c8b9fc"
  },
  {
   "slug": "solidcraft",
-  "current": "v0.69.1",
-  "latest": "v0.70.0",
+  "current": "v0.70.0",
+  "latest": "v0.71.0",
   "changed": true,
-  "asset": "solidcraft-0.70.0-windows-arm64-portable.zip",
-  "sha256": "aa0e2fb261ba2ab83c5fb7babf486e6203f6e59ed61c84e5be56a760a4fafed6"
+  "asset": "solidcraft-0.71.0-windows-arm64-portable.zip",
+  "sha256": "82ef33129df213b6b5abf5bb1e8d866f353018ac14cdaec5c0ff073620d538a8"
  },
  {
   "slug": "roomy",
@@ -21,11 +23,9 @@
  },
  {
   "slug": "repixel",
-  "current": "v0.4.0",
+  "current": "v0.5.0",
   "latest": "v0.5.0",
-  "changed": true,
-  "asset": "RePixel-0.5.0-windows-arm64-portable.zip",
-  "sha256": "1de51ddd55906a2f6a8f0a4b7d1201da439e41e7334f82a8486b9d7364d4958f"
+  "changed": false
  },
  {
   "slug": "dictator",

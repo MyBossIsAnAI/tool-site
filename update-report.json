@@ -1,19 +1,17 @@
 [
  {
   "slug": "prism",
-  "current": "v1.4.3",
+  "current": "v1.4.4",
   "latest": "v1.4.4",
-  "changed": true,
-  "asset": "Prism-1.4.4-windows-x64-portable.zip",
-  "sha256": "fd1c4c988f1b1ea613b8373083084cc5710427bf12d0d0bceafedc6096c8b9fc"
+  "changed": false
  },
  {
   "slug": "solidcraft",
-  "current": "v0.70.0",
-  "latest": "v0.71.0",
+  "current": "v0.71.0",
+  "latest": "v0.72.1",
   "changed": true,
-  "asset": "solidcraft-0.71.0-windows-arm64-portable.zip",
-  "sha256": "82ef33129df213b6b5abf5bb1e8d866f353018ac14cdaec5c0ff073620d538a8"
+  "asset": "solidcraft-0.72.1-windows-arm64-portable.zip",
+  "sha256": "ecb9dbf3e2a09b81edd7beac6c58056c16f42885fd26a395f9c6d52fda0eb17c"
  },
  {
   "slug": "roomy",

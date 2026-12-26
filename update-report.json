@@ -7,11 +7,11 @@
  },
  {
   "slug": "solidcraft",
-  "current": "v0.71.0",
-  "latest": "v0.72.1",
+  "current": "v0.72.1",
+  "latest": "v0.73.0",
   "changed": true,
-  "asset": "solidcraft-0.72.1-windows-arm64-portable.zip",
-  "sha256": "ecb9dbf3e2a09b81edd7beac6c58056c16f42885fd26a395f9c6d52fda0eb17c"
+  "asset": "solidcraft-0.73.0-windows-arm64-portable.zip",
+  "sha256": "cd1640e21dd3f97babb56c99a437888a03c59ca6b82801a3c268ba1502209bbb"
  },
  {
   "slug": "roomy",
@@ -46,8 +46,10 @@
  {
   "slug": "moneyprinterturbo",
   "current": "v1.3.13",
-  "latest": "v1.3.13",
-  "changed": false
+  "latest": "v1.3.14",
+  "changed": true,
+  "asset": "MoneyPrinterTurbo-Desktop-windows-x64.zip",
+  "sha256": "fc98883fbf5f9e03021ff1b17cd64a0e2ced018cb029f83a4b1a165c2fe5ed1a"
  },
  {
   "slug": "powertoys",

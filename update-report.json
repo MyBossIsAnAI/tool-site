@@ -7,11 +7,11 @@
  },
  {
   "slug": "solidcraft",
-  "current": "v0.72.1",
-  "latest": "v0.73.0",
+  "current": "v0.73.0",
+  "latest": "v0.75.0",
   "changed": true,
-  "asset": "solidcraft-0.73.0-windows-arm64-portable.zip",
-  "sha256": "cd1640e21dd3f97babb56c99a437888a03c59ca6b82801a3c268ba1502209bbb"
+  "asset": "solidcraft-0.75.0-windows-arm64-portable.zip",
+  "sha256": "2e34bdc191fb4ad8d013829425ded8cb308bd1e4a103b2910c4070184611c545"
  },
  {
   "slug": "roomy",
@@ -22,8 +22,10 @@
  {
   "slug": "repixel",
   "current": "v0.5.0",
-  "latest": "v0.5.0",
-  "changed": false
+  "latest": "v0.6.0",
+  "changed": true,
+  "asset": "RePixel-0.6.0-windows-arm64-portable.zip",
+  "sha256": "8d1b6b2b34d92d7336412e1511eb46368b573451cb7c32134234e8c1ff5b5e40"
  },
  {
   "slug": "dictator",
@@ -45,11 +47,9 @@
  },
  {
   "slug": "moneyprinterturbo",
-  "current": "v1.3.13",
+  "current": "v1.3.14",
   "latest": "v1.3.14",
-  "changed": true,
-  "asset": "MoneyPrinterTurbo-Desktop-windows-x64.zip",
-  "sha256": "fc98883fbf5f9e03021ff1b17cd64a0e2ced018cb029f83a4b1a165c2fe5ed1a"
+  "changed": false
  },
  {
   "slug": "powertoys",

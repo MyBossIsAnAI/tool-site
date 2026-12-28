@@ -7,11 +7,11 @@
  },
  {
   "slug": "solidcraft",
-  "current": "v0.73.0",
-  "latest": "v0.75.0",
+  "current": "v0.75.0",
+  "latest": "v0.76.0",
   "changed": true,
-  "asset": "solidcraft-0.75.0-windows-arm64-portable.zip",
-  "sha256": "2e34bdc191fb4ad8d013829425ded8cb308bd1e4a103b2910c4070184611c545"
+  "asset": "solidcraft-0.76.0-windows-arm64-portable.zip",
+  "sha256": "72fe66b1bbc9f15406ecb8f24ec55ea1ea4a0baa8e94cc8f98be767d5c4cffdd"
  },
  {
   "slug": "roomy",
@@ -21,11 +21,9 @@
  },
  {
   "slug": "repixel",
-  "current": "v0.5.0",
+  "current": "v0.6.0",
   "latest": "v0.6.0",
-  "changed": true,
-  "asset": "RePixel-0.6.0-windows-arm64-portable.zip",
-  "sha256": "8d1b6b2b34d92d7336412e1511eb46368b573451cb7c32134234e8c1ff5b5e40"
+  "changed": false
  },
  {
   "slug": "dictator",

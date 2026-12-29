@@ -2,16 +2,18 @@
  {
   "slug": "prism",
   "current": "v1.4.4",
-  "latest": "v1.4.4",
-  "changed": false
+  "latest": "v1.4.5",
+  "changed": true,
+  "asset": "Prism-1.4.5-windows-x64-portable.zip",
+  "sha256": "d52668a029765a89df240d1e1e343d7960f9cfca684c972c5c08ac1d17e50da6"
  },
  {
   "slug": "solidcraft",
-  "current": "v0.75.0",
-  "latest": "v0.76.0",
+  "current": "v0.76.0",
+  "latest": "v0.77.0",
   "changed": true,
-  "asset": "solidcraft-0.76.0-windows-arm64-portable.zip",
-  "sha256": "72fe66b1bbc9f15406ecb8f24ec55ea1ea4a0baa8e94cc8f98be767d5c4cffdd"
+  "asset": "solidcraft-0.77.0-windows-arm64-portable.zip",
+  "sha256": "0d9e5f41399c2407467341127def10f816e107b5e61ef9f3005a5c8c6992fe61"
  },
  {
   "slug": "roomy",
@@ -52,8 +54,10 @@
  {
   "slug": "powertoys",
   "current": "v0.103.3551",
-  "latest": "v0.103.3551",
-  "changed": false
+  "latest": "v0.103.3622",
+  "changed": true,
+  "asset": "PowerToysUserSetup-0.103.3622.0-x64.exe",
+  "sha256": "f401c5fbe76ad0cae0245748773b60f38c0018b258909e068b7bae5064afe3d8"
  },
  {
   "slug": "localsend",

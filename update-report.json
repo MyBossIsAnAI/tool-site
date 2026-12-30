@@ -1,19 +1,17 @@
 [
  {
   "slug": "prism",
-  "current": "v1.4.4",
+  "current": "v1.4.5",
   "latest": "v1.4.5",
-  "changed": true,
-  "asset": "Prism-1.4.5-windows-x64-portable.zip",
-  "sha256": "d52668a029765a89df240d1e1e343d7960f9cfca684c972c5c08ac1d17e50da6"
+  "changed": false
  },
  {
   "slug": "solidcraft",
-  "current": "v0.76.0",
-  "latest": "v0.77.0",
+  "current": "v0.77.0",
+  "latest": "v0.78.0",
   "changed": true,
-  "asset": "solidcraft-0.77.0-windows-arm64-portable.zip",
-  "sha256": "0d9e5f41399c2407467341127def10f816e107b5e61ef9f3005a5c8c6992fe61"
+  "asset": "solidcraft-0.78.0-windows-arm64-portable.zip",
+  "sha256": "ad77f4b2cbb81fa4e9d0456577c64515cd8979ee48802f5ef712b804c302c4f1"
  },
  {
   "slug": "roomy",
@@ -24,8 +22,10 @@
  {
   "slug": "repixel",
   "current": "v0.6.0",
-  "latest": "v0.6.0",
-  "changed": false
+  "latest": "v0.7.0",
+  "changed": true,
+  "asset": "RePixel-0.7.0-windows-arm64-portable.zip",
+  "sha256": "d4a490908412c3efd901f0d449ceca714dcdb8da51b52da919dafe406c0fd7a1"
  },
  {
   "slug": "dictator",
@@ -53,11 +53,9 @@
  },
  {
   "slug": "powertoys",
-  "current": "v0.103.3551",
+  "current": "v0.103.3622",
   "latest": "v0.103.3622",
-  "changed": true,
-  "asset": "PowerToysUserSetup-0.103.3622.0-x64.exe",
-  "sha256": "f401c5fbe76ad0cae0245748773b60f38c0018b258909e068b7bae5064afe3d8"
+  "changed": false
  },
  {
   "slug": "localsend",

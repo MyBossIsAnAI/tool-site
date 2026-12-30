@@ -4,19 +4,19 @@
   "version": "v1.4.5",
   "mirror": "Prism-1.4.5-windows-x64-portable.zip",
   "sha": "d52668a029765a89df240d1e1e343d7960f9cfca684c972c5c08ac1d17e50da6",
-  "stars": 7816,
+  "stars": 8327,
   "downloads": 19706,
   "updated": "2026-12-29",
   "asset_pattern": "windows.*portable\\.zip$"
  },
  "solidcraft": {
   "repo": "tangency-labs/solidcraft",
-  "version": "v0.77.0",
-  "mirror": "solidcraft-0.77.0-windows-arm64-portable.zip",
-  "sha": "0d9e5f41399c2407467341127def10f816e107b5e61ef9f3005a5c8c6992fe61",
-  "stars": 23564,
-  "downloads": 31403,
-  "updated": "2026-12-29",
+  "version": "v0.78.0",
+  "mirror": "solidcraft-0.78.0-windows-arm64-portable.zip",
+  "sha": "ad77f4b2cbb81fa4e9d0456577c64515cd8979ee48802f5ef712b804c302c4f1",
+  "stars": 23731,
+  "downloads": 37211,
+  "updated": "2026-12-30",
   "asset_pattern": "windows.*portable\\.zip$"
  },
  "roomy": {
@@ -24,19 +24,19 @@
   "version": "v0.1.9",
   "mirror": "Roomy-Setup.exe",
   "sha": "1057e6821abea3c55f89b82af317503ce9de45851c18dfc8e054a0ff174481d2",
-  "stars": 2528,
+  "stars": 2561,
   "downloads": 1331,
   "updated": "2026-12-16",
   "asset_pattern": "Roomy-Setup\\.exe$"
  },
  "repixel": {
   "repo": "juansebsol/re-pixel",
-  "version": "v0.6.0",
-  "mirror": "RePixel-0.6.0-windows-arm64-portable.zip",
-  "sha": "8d1b6b2b34d92d7336412e1511eb46368b573451cb7c32134234e8c1ff5b5e40",
-  "stars": 1945,
-  "downloads": 522,
-  "updated": "2026-12-26",
+  "version": "v0.7.0",
+  "mirror": "RePixel-0.7.0-windows-arm64-portable.zip",
+  "sha": "d4a490908412c3efd901f0d449ceca714dcdb8da51b52da919dafe406c0fd7a1",
+  "stars": 1973,
+  "downloads": 675,
+  "updated": "2026-12-30",
   "asset_pattern": "windows.*portable\\.zip$"
  },
  "dictator": {
@@ -44,7 +44,7 @@
   "version": "v0.8.0",
   "mirror": "Dictator-Setup-0.8.0.exe",
   "sha": "16e22fbc2c9df0276151718663326b38c179373fc09f0bcd0c10690b26f89149",
-  "stars": 1292,
+  "stars": 1290,
   "downloads": 29,
   "updated": "2026-12-17",
   "asset_pattern": "Dictator-Setup-.*\\.exe$"
@@ -54,7 +54,7 @@
   "version": "2026.12.12",
   "mirror": "yt-dlp.exe",
   "sha": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
-  "stars": 219368,
+  "stars": 219652,
   "downloads": 0,
   "updated": "2026-12-13",
   "asset_pattern": "^yt-dlp\\.exe$"
@@ -64,7 +64,7 @@
   "version": "v5.2",
   "mirror": "scrcpy-win64-v5.2.zip",
   "sha": "f5f70ed1f7fa09577f1b6d79743623bfd52f325c5e4d3c37eec6771d8234e0fa",
-  "stars": 159568,
+  "stars": 159725,
   "downloads": 5520,
   "updated": "2026-12-22",
   "asset_pattern": "scrcpy-win64-.*\\.zip$"
@@ -74,7 +74,7 @@
   "version": "v1.3.14",
   "mirror": "MoneyPrinterTurbo-Desktop-windows-x64.zip",
   "sha": "fc98883fbf5f9e03021ff1b17cd64a0e2ced018cb029f83a4b1a165c2fe5ed1a",
-  "stars": 151314,
+  "stars": 151510,
   "downloads": 735,
   "updated": "2026-12-26",
   "asset_pattern": "windows-x64\\.zip$"
@@ -84,7 +84,7 @@
   "version": "v0.103.3622",
   "mirror": "PowerToysUserSetup-0.103.3622.0-x64.exe",
   "sha": "f401c5fbe76ad0cae0245748773b60f38c0018b258909e068b7bae5064afe3d8",
-  "stars": 143221,
+  "stars": 143290,
   "downloads": 150148,
   "updated": "2026-12-29",
   "asset_pattern": "PowerToysUserSetup-.*-x64\\.exe$"
@@ -94,7 +94,7 @@
   "version": "v1.19.1",
   "mirror": "LocalSend-1.19.1-windows-x86-64.exe",
   "sha": "3769facc20090100b40b68836d8dee24fb4a7d5321124af6aad2281f483df98a",
-  "stars": 107183,
+  "stars": 107435,
   "downloads": 0,
   "updated": "2026-12-12",
   "asset_pattern": "windows-x86-64\\.exe$"
@@ -104,7 +104,7 @@
   "version": "v2.2.0",
   "mirror": "syncthing-windows-amd64-v2.2.0.zip",
   "sha": "b1d231de3656f3f0160f0cac88c6652da8e568827971a7b418b2c07de3184315",
-  "stars": 92300,
+  "stars": 92347,
   "downloads": 0,
   "updated": "2026-12-08",
   "asset_pattern": "syncthing-windows-amd64-.*\\.zip$"
@@ -114,7 +114,7 @@
   "version": "open-design-v0.27.4",
   "mirror": "open-design-0.27.4-win-x64-setup.exe",
   "sha": "1be3dd03ca75355cb6b4e75c092ffc64eeb2c47e13cbc394a1e095912fdef416",
-  "stars": 114005,
+  "stars": 114148,
   "downloads": 0,
   "updated": "2026-12-09",
   "asset_pattern": "win-x64-setup\\.exe$"

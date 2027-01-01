@@ -1,27 +1,21 @@
 [
  {
   "slug": "prism",
-  "current": "v1.4.5",
+  "current": "v1.4.6",
   "latest": "v1.4.6",
-  "changed": true,
-  "asset": "Prism-1.4.6-windows-x64-portable.zip",
-  "sha256": "dd9752dd9cec1d35b455de30f5b3149a3817b9d1589e77ed82e62139d5a41ccb"
+  "changed": false
  },
  {
   "slug": "solidcraft",
-  "current": "v0.78.0",
+  "current": "v0.79.0",
   "latest": "v0.79.0",
-  "changed": true,
-  "asset": "solidcraft-0.79.0-windows-arm64-portable.zip",
-  "sha256": "936379248df7cc67d1eb23676eb41d29892e1b6267ba4560dea0b81ac802e089"
+  "changed": false
  },
  {
   "slug": "roomy",
-  "current": "v0.1.9",
+  "current": "v0.1.10",
   "latest": "v0.1.10",
-  "changed": true,
-  "asset": "Roomy-Setup.exe",
-  "sha256": "20794a6dd84e18de9721e86d0204040d48df93047d59ff9ef23b617ce797c6a7"
+  "changed": false
  },
  {
   "slug": "repixel",
